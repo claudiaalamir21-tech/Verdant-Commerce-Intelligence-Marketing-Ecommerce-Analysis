@@ -97,13 +97,7 @@ These are proposed actions from the analysis, not measured post-implementation r
 
 ## Deliverables
 
-- [Interactive Power BI report (.pbix)](Verdant-Commerce-Intelligence-Power-BI-Report.pbix)
-- [Executive Report & Action Plan (PowerPoint)](deliverables/Verdant-Commerce-Intelligence-Executive-Report-and-Action-Plan.pptx)
-- [Report walkthrough recording (MP4)](Verdant-Commerce-Intelligence-Report-Walkthrough.mp4)
-- [Original project brief (PDF)](deliverables/Original-Project-Brief.pdf)
-- Report-page screenshots in the `screenshots/` folder
-
-The SQL scripts and Python notebooks are part of the analytical workflow description; they are not listed as downloadable deliverables because they were not included in the supplied project files.
+The downloadable files will be linked here once the source files have been added to the repository. The report-page screenshots are already displayed in the **Report Preview** section above.
 
 ## Tools & Skills
 
