@@ -47,24 +47,24 @@ DAX is used within Power BI; it is not a separate platform in the workflow.
 The landing page is shown first, followed by the report pages in a visual gallery. The screenshots are embedded below so visitors can scan the report directly in the README without opening each image separately.
 
 <p align="center">
-  <img src="Screenshot%202026-12-08%20042605.png" alt="Verdant Commerce Intelligence — Landing Page" width="100%">
+  <img src="01-landing-page.png" alt="Verdant Commerce Intelligence — Landing Page" width="100%">
 </p>
 
 | Executive Overview | Trends & Seasonality |
 |---|---|
-| <img src="Screenshot%202026-12-08%20042621.png" alt="Executive Overview" width="100%"> | <img src="Screenshot%202026-12-08%20042720.png" alt="Trends and Seasonality" width="100%"> |
+| <img src="02-executive-overview.png" alt="Executive Overview" width="100%"> | <img src="03-trends-seasonality.png" alt="Trends and Seasonality" width="100%"> |
 
 | Campaign & Channel Performance | Funnel, Traffic & Experiment |
 |---|---|
-| <img src="Screenshot%202026-12-08%20042734.png" alt="Campaign and Channel Performance" width="100%"> | <img src="Screenshot%202026-12-08%20042753.png" alt="Funnel, Traffic and Experiment" width="100%"> |
+| <img src="04-campaign-channel-performance.png" alt="Campaign and Channel Performance" width="100%"> | <img src="05-funnel-traffic-experiment.png" alt="Funnel, Traffic and Experiment" width="100%"> |
 
 | Customer Profile | Customer Value & Retention |
 |---|---|
-| <img src="Screenshot%202026-12-08%20042808.png" alt="Customer Profile" width="100%"> | <img src="Screenshot%202026-12-08%20042826.png" alt="Customer Value and Retention" width="100%"> |
+| <img src="06-customer-profile.png" alt="Customer Profile" width="100%"> | <img src="07-customer-value-retention.png" alt="Customer Value and Retention" width="100%"> |
 
 | Category Performance & Refunds | Recommendations |
 |---|---|
-| <img src="Screenshot%202026-12-08%20042845.png" alt="Category Performance and Refunds" width="100%"> | <img src="Screenshot%202026-12-08%20042900.png" alt="Strategic Recommendations" width="100%"> |
+| <img src="08-category-refunds.png" alt="Category Performance and Refunds" width="100%"> | <img src="09-recommendations.png" alt="Strategic Recommendations" width="100%"> |
 
 ## Key Findings
 
