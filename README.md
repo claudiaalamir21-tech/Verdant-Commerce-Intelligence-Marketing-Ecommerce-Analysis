@@ -47,24 +47,24 @@ DAX is used within Power BI; it is not a separate platform in the workflow.
 The landing page is shown first, followed by the report pages in a visual gallery. The screenshots are embedded below so visitors can scan the report directly in the README without opening each image separately.
 
 <p align="center">
-  <img src="01-landing-page.png" alt="Verdant Commerce Intelligence — Landing Page" width="100%">
+  ![Verdant Commerce Intelligence — Landing Page](./01-landing-page.png)
 </p>
 
 | Executive Overview | Trends & Seasonality |
 |---|---|
-| <img src="02-executive-overview.png" alt="Executive Overview" width="100%"> | <img src="03-trends-seasonality.png" alt="Trends and Seasonality" width="100%"> |
+| ![Executive Overview](./02-executive-overview.png) | ![Trends and Seasonality](./03-trends-seasonality.png) |
 
 | Campaign & Channel Performance | Funnel, Traffic & Experiment |
 |---|---|
-| <img src="04-campaign-channel-performance.png" alt="Campaign and Channel Performance" width="100%"> | <img src="05-funnel-traffic-experiment.png" alt="Funnel, Traffic and Experiment" width="100%"> |
+| ![Campaign and Channel Performance](./04-campaign-channel-performance.png) | ![Funnel, Traffic and Experiment](./05-funnel-traffic-experiment.png) |
 
 | Customer Profile | Customer Value & Retention |
 |---|---|
-| <img src="06-customer-profile.png" alt="Customer Profile" width="100%"> | <img src="07-customer-value-retention.png" alt="Customer Value and Retention" width="100%"> |
+| ![Customer Profile](./06-customer-profile.png) | ![Customer Value and Retention](./07-customer-value-retention.png) |
 
 | Category Performance & Refunds | Recommendations |
 |---|---|
-| <img src="08-category-refunds.png" alt="Category Performance and Refunds" width="100%"> | <img src="09-recommendations.png" alt="Strategic Recommendations" width="100%"> |
+| ![Category Performance and Refunds](./08-category-refunds.png) | ![Strategic Recommendations](./09-recommendations.png) |
 
 ## Key Findings
 
