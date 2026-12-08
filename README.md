@@ -97,7 +97,14 @@ These are proposed actions from the analysis, not measured post-implementation r
 
 ## Deliverables
 
-The downloadable files will be linked here once the source files have been added to the repository. The report-page screenshots are already displayed in the **Report Preview** section above.
+## Deliverables
+
+- [Executive Report & Action Plan (PowerPoint)](./deliverables/Verdant-Commerce-Intelligence-Executive-Report-and-Action-Plan.pptx)
+- [Original Project Brief (PDF)](./deliverables/Original-Project-Brief.pdf)
+- [Full Power BI Report (.pbix)](https://github.com/claudiaalamir21-tech/Verdant-Commerce-Intelligence-Marketing-Ecommerce-Analysis/releases/download/v1.0.0/Graduation.project.-.Marketing.pbix)
+- [Report Walkthrough Video (MP4)](https://github.com/claudiaalamir21-tech/Verdant-Commerce-Intelligence-Marketing-Ecommerce-Analysis/releases/download/v1.0.0/Screen.Recording.2026-12-08.042426.mp4)
+
+The Power BI report and walkthrough video are attached to the [v1.0.0 GitHub Release](https://github.com/claudiaalamir21-tech/Verdant-Commerce-Intelligence-Marketing-Ecommerce-Analysis/releases/tag/v1.0.0). Report-page screenshots are displayed in the **Report Preview** section above.
 
 ## Tools & Skills
 
