@@ -44,10 +44,6 @@ DAX is used within Power BI; it is not a separate platform in the workflow.
 
 ## Report Preview
 
-<p align="center">
-  ![Verdant Commerce Intelligence — Landing Page](./01-landing-page.png)
-</p>
-
 | Executive Overview | Trends & Seasonality |
 |---|---|
 | ![Executive Overview](./02-executive-overview.png) | ![Trends and Seasonality](./03-trends-seasonality.png) |
