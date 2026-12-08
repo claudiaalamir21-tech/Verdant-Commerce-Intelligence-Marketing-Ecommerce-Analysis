@@ -105,8 +105,6 @@ These are proposed actions from the analysis, not measured post-implementation r
 
 **SQL** · **Python** · **Microsoft Power BI** · **DAX**
 
-Data preparation, relational data modeling, exploratory analysis, statistical analysis, customer segmentation, campaign analysis, funnel analysis, KPI development, data visualization, and business recommendations.
-
 ## About Me
 
 **Claudia Al-Amir** | Data Analyst  
