@@ -97,8 +97,6 @@ These are proposed actions from the analysis, not measured post-implementation r
 
 ## Deliverables
 
-## Deliverables
-
 - [Executive Report & Action Plan (PowerPoint)](./deliverables/Verdant-Commerce-Intelligence-Executive-Report-and-Action-Plan.pptx)
 - [Original Project Brief (PDF)](./deliverables/Original-Project-Brief.pdf)
 - [Full Power BI Report (.pbix)](https://github.com/claudiaalamir21-tech/Verdant-Commerce-Intelligence-Marketing-Ecommerce-Analysis/releases/download/v1.0.0/Graduation.project.-.Marketing.pbix)
