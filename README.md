@@ -44,8 +44,6 @@ DAX is used within Power BI; it is not a separate platform in the workflow.
 
 ## Report Preview
 
-The landing page is shown first, followed by the report pages in a visual gallery. The screenshots are embedded below so visitors can scan the report directly in the README without opening each image separately.
-
 <p align="center">
   ![Verdant Commerce Intelligence — Landing Page](./01-landing-page.png)
 </p>
